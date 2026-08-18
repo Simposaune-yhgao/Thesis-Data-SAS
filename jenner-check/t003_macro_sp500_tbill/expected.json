@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T16:56:00Z",
+  "_captured_run_id": "r_6fba69d848914840bd0d1e3044774fcc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote macroeco (6 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

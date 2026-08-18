@@ -1,0 +1,66 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA t1
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote t1 (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA t2
+
+
+NOTE: Read 16 rows from t1.
+NOTE: Wrote t2 (14 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=t2
+
+NOTE: Read 14 rows from t2.
+NOTE: Wrote t2 (14 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA t3
+
+
+NOTE: Read 14 rows from t2.
+NOTE: Wrote t3 (13 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA t4
+
+
+NOTE: Read 13 rows from t3.
+NOTE: Wrote t4 (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA t5
+
+
+NOTE: Read 13 rows from t3.
+NOTE: Wrote t5 (13 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=t5
+
+NOTE: Read 13 rows from t5.
+NOTE: Wrote t5 (13 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA t6
+
+
+NOTE: Read 13 rows from t5.
+NOTE: Wrote t6 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=t4
+
+NOTE: PROC PRINT completed: 3 observations printed, 6 variables
+NOTE: PROC PRINT data=t6
+
+NOTE: PROC PRINT completed: 2 observations printed, 6 variables

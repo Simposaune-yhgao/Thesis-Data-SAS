@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table4_doublesort",
+  "source_file": "table34- traning outcome/table4.sas",
+  "source_blob_sha": "58c4cfb81e8b5f2da3b9051ac9c5aca05331b667",
+  "source_commit": "8699e6b88b9f2c46ccbf5f3dca0fedfcccc0c8d0",
+  "notes": "Double-sort (PROC RANK by pi_merton then by size within rank1) portfolio table via PROC MEANS + PROC TRANSPOSE, matching the author's Table IV construction. libname ff.testdata replaced with a 20-row inline mock panel (permno/date/year/month/price/ret/next_ret1/mb/pi_merton/size); dangling reference to an undefined 'table3' dataset replaced with the actual out2 dataset it fed from; PROC RANK's GROUP= corrected to the documented GROUPS= (SAS 9.4 Procedures Guide) since GROUP= is not valid SAS 9.4 syntax."
+}

@@ -1,0 +1,129 @@
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Dli
+
+                                                             N
+                                          year    month    Obs           Mean
+                                          -----------------------------------
+                                          1990    1          1      0.0009677
+
+                                                  2          1      0.0015889
+
+                                                  3          1      0.0025552
+
+                                                  4          1      0.0081975
+
+                                                  5          1      0.0178644
+
+                                                  6          1      0.0287165
+
+                                                  7          1      0.0547993
+
+                                                  8          1      0.0968006
+
+                                                  9          1      0.1468591
+
+                                                  10         1      0.1976625
+
+                                                  11         1      0.0139034
+
+                                                  12         1      0.0046612
+                                          -----------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           Mean
+ -----------------------
+ sv            0.9521186
+ del_sv        0.0021906
+ -----------------------
+
+                    The CORR Procedure
+                  4 Variables:    del_sv   emkt   smb   hml
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+del_sv          11   0.00219   0.07877   0.02410  -0.05955   0.22903
+emkt            12  -0.00341   0.05393  -0.04090  -0.09430   0.09750
+smb             12  -0.01098   0.02651  -0.13180  -0.05210   0.02980
+hml             12   0.00764   0.01493   0.09170  -0.02120   0.02890
+   Pearson Correlation Coefficients
+          Prob > |r| under H0: Rho=0
+          Number of Observations
+              del_sv      emkt       smb       hml
+--------  --------  --------  --------  --------
+del_sv     1.00000   0.52872   0.46808  -0.11846
+              .       0.0945    0.1465    0.7287
+                11        11        11        11
+emkt       0.52872   1.00000   0.67218  -0.75993
+            0.0945      .       0.0166    0.0041
+                11        12        12        12
+smb        0.46808   0.67218   1.00000  -0.24441
+            0.1465    0.0166      .       0.4439
+                11        12        12        12
+hml       -0.11846  -0.75993  -0.24441   1.00000
+            0.7287    0.0041    0.4439      .
+                11        12        12        12
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: emkt                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00764      0.00764      3.49    0.0945
+Error                   9         0.01969      0.00219                    
+Corrected Total        10         0.02733                                 
+
+Root MSE           0.04677    R-Square            0.2795
+Dependent Mean       0.00254    Adj R-Sq            0.1995
+Coeff Var       1844.17207
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.00177         0.01411      0.13    0.9031
+del_sv            1   0.35089         0.18777      1.87    0.0945
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL2                                                      
+                                                Dependent Variable: smb                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00159      0.00159      2.53    0.1465
+Error                   9         0.00566      0.00063                    
+Corrected Total        10         0.00724                                 
+
+Root MSE           0.02507    R-Square            0.2191
+Dependent Mean      -0.00905    Adj R-Sq            0.1323
+Coeff Var       -276.84604
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -0.00940         0.00756     -1.24    0.2450
+del_sv            1   0.15991         0.10063      1.59    0.1465
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL3                                                      
+                                                Dependent Variable: hml                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00003      0.00003      0.13    0.7287
+Error                   9         0.00216      0.00024                    
+Corrected Total        10         0.00219                                 
+
+Root MSE           0.01549    R-Square            0.0140
+Dependent Mean       0.00624    Adj R-Sq           -0.0955
+Coeff Var        248.45631
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.00629         0.00467      1.34    0.2116
+del_sv            1  -0.02226         0.06220     -0.36    0.7287
+
