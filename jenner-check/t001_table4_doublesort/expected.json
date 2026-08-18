@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T16:51:28Z",
+  "_captured_run_id": "r_cdc048a5a5d2472289d90c7a497925d0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC RANK data=allinone out=out1 descending groups=5",
+    "NOTE: PROC TRANSPOSE data=portmean1",
+    "NOTE: PROC PRINT completed: 20 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

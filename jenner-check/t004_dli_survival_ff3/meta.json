@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_dli_survival_ff3",
+  "source_file": "Distant to Default/failed1_sv/sv.sas",
+  "source_blob_sha": "557236f5424f6633b4b9ee2333c20890b96558cc",
+  "source_commit": "8699e6b88b9f2c46ccbf5f3dca0fedfcccc0c8d0",
+  "notes": "Distance-to-default -> default-likelihood-indicator (Normal CDF) -> survival-probability pipeline, merged with Fama-French 3-factor data and analyzed with PROC CORR / PROC REG. Original PROC IMPORT of a hardcoded 'D:\\ResearchData\\sv\\US-nohead.csv' replaced with a 12-row inline mock DTD series; the FF3 factor file (previously read from an external ff3factor dataset via a different script) replaced with a small inline FF3 mock series over the same 1990 window. CDF/DIF/LAG/CORR/REG logic unmodified."
+}

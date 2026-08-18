@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_sp500_tbill",
+  "source_file": "Data before Matlab/macroeco.sas",
+  "source_blob_sha": "cbfca17f03f9d3e666129a5db53f795bc124cd17",
+  "source_commit": "8699e6b88b9f2c46ccbf5f3dca0fedfcccc0c8d0",
+  "notes": "Builds a monthly S&P 500 trailing-return series and merges it with T-bill rates by year/month, a macro-control step feeding the author's default-prediction model. LIBNAME BEAVAR (hardcoded D: path) replaced with small inline daily S&P/T-bill series (both public market data types, not firm- or person-level); the final 'file c:\\tmp\\macro.txt; put ...' step (hardcoded local path) replaced with PROC PRINT. Date/month-end/merge logic unmodified."
+}

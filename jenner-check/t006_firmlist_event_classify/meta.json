@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_firmlist_event_classify",
+  "source_file": "Data for JCDuan Model/firmfirmlist.sas",
+  "source_blob_sha": "28694272087d51fb84b14565734a68093c6ea76d",
+  "source_commit": "8699e6b88b9f2c46ccbf5f3dca0fedfcccc0c8d0",
+  "notes": "Builds a per-firm start/end observation window (in months since a reference year) from a DTD-bearing panel, then classifies each firm's delisting code into an outcome (0=active, 1=default, 2=M&A) via the author's own SELECT/WHEN DLSTCD ranges -- feeding J.C. Duan's forward-intensity default model. LIBNAME BEAVAR and the delist library (hardcoded D:/local paths) replaced with an 11-row inline mock firm-month panel (one row carries the sentinel DTD=99999 the author's own WHERE clause excludes) and a small inline delist dataset covering each of the three event branches. The two 'file ...; put ...;' export steps (hardcoded local paths) are replaced with PROC PRINT; the firmlist/event construction logic is otherwise unmodified."
+}

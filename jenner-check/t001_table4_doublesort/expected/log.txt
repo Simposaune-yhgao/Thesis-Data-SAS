@@ -1,0 +1,80 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA allinone
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote allinone (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=allinone
+
+NOTE: Read 20 rows from allinone.
+NOTE: Wrote allinone (20 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA allinone1
+
+
+NOTE: Read 20 rows from allinone.
+NOTE: Wrote allinone1 (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=allinone out=out1 descending groups=5
+
+
+NOTE: Read 20 rows from allinone.
+NOTE: Wrote out1 (20 rows, 9 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=out1
+
+NOTE: Read 20 rows from out1.
+NOTE: Wrote out1 (20 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC RANK data=out1 out=out2 groups=5
+
+
+NOTE: Read 20 rows from out1.
+NOTE: Wrote out2 (20 rows, 10 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=out2
+
+NOTE: Read 20 rows from out2.
+NOTE: Wrote out2 (20 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset portmean has 30 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA portmean1
+
+
+NOTE: Read 30 rows from portmean.
+NOTE: Wrote portmean1 (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=portmean1
+
+NOTE: Created 20 rows.
+NOTE: Output written to /tmp/work/r_cdc048a5a5d2472289d90c7a497925d0/work/aa8bc99c-54aa-46b1-8b14-b0e70c564967/tableiv.avro.
+NOTE: PROC SORT data=TableIV
+
+NOTE: Read 20 rows from .
+NOTE: Wrote  (20 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA TableIV
+
+
+NOTE: Read 20 rows from TableIV.
+NOTE: Wrote TableIV (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=TableIV
+
+NOTE: PROC PRINT completed: 20 observations printed, 6 variables

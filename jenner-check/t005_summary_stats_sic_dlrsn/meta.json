@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_summary_stats_sic_dlrsn",
+  "source_file": "Summary Statistics/table1.sas",
+  "source_blob_sha": "c34acd43cab7b03bdd4072b315a0053e2f50fd40",
+  "source_commit": "8699e6b88b9f2c46ccbf5f3dca0fedfcccc0c8d0",
+  "notes": "Summary-statistics table: excludes financial-sector SIC codes (6000-6799), dedups a firm-year panel by gvkey within year, counts firms per year, then isolates dlrsn=02 (bankruptcy/liquidation) rows and counts them per year. LIBNAME VX (hardcoded D: path) replaced with a 16-row inline mock panel spanning several SIC codes (including two financial-sector rows meant to be filtered) and two dlrsn=02 rows. One mechanical fix: the original has two consecutive 'data t2; set t1;' steps where the second overwrites the first and silently drops the year variable the rest of the script needs -- combined into one step so the author's sort/dedup/count logic actually runs; that logic itself is unmodified."
+}

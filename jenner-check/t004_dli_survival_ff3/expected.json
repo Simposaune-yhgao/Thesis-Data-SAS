@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T16:59:00Z",
+  "_captured_run_id": "r_2652f379097b4d73b05fbad8cafa4243",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CORR data=svff3",
+    "NOTE: PROC REG data=svff3",
+    "NOTE: PROC REG: processed 3 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

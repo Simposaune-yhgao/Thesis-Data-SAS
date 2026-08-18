@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_firm_gap_detection",
+  "source_file": "Data before Matlab/FirmNotConsecutive.sas",
+  "source_blob_sha": "86440f02c70630b72efee1b647c80d0a4df2f56a",
+  "source_commit": "8699e6b88b9f2c46ccbf5f3dca0fedfcccc0c8d0",
+  "notes": "LAG-based consecutive year-month gap detector for a firm panel keyed by PERMNO. LIBNAME DATA (a hardcoded local Windows path) replaced with a 15-row inline mock panel across 4 firms, two of which have a deliberately skipped month so the detector has something real to find; final write-back to the external permanent library replaced with PROC PRINT of the in-memory result. Gap logic itself is unmodified."
+}
